@@ -1,143 +1,126 @@
-body {
+/* ===== Global Styles ===== */
+* {
+  box-sizing: border-box;
   margin: 0;
-  font-family: 'Inter', sans-serif;
-  background: #f7f8fa;
-}
-
-.app-container {
-  display: flex;
-  height: 100vh;
-}
-
-/* SIDEBAR */
-.sidebar {
-  width: 240px;
-  background: #1e1f29;
-  color: white;
-  padding: 20px;
-}
-
-.sidebar .logo {
-  font-size: 22px;
-  margin-bottom: 40px;
-}
-
-.sidebar ul {
-  list-style: none;
   padding: 0;
 }
 
-.sidebar ul li {
-  padding: 12px 10px;
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f7f8fa;
+  color: #333;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+h1, h2, h3 {
   margin-bottom: 10px;
-  cursor: pointer;
-  border-radius: 8px;
-  transition: 0.2s;
 }
 
-.sidebar ul li:hover {
-  background: #343541;
+/* ===== Navbar ===== */
+.navbar {
+  display: flex;
+  gap: 20px;
+  background-color: #1e1f29;
+  color: white;
+  padding: 15px 30px;
 }
 
-/* CONTENT AREA */
-.main-content {
-  flex: 1;
+.navbar a {
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #4a90e2;
+  text-decoration: underline;
+}
+
+/* ===== Page Container ===== */
+.page-container {
+  padding: 20px 30px;
+}
+
+/* ===== Forms ===== */
+form {
   display: flex;
   flex-direction: column;
-}
-
-.header {
-  background: white;
-  padding: 15px 20px;
-  border-bottom: 1px solid #ddd;
-}
-
-.page-content {
-  padding: 25px;
-}
-
-.page-title {
-  margin-bottom: 20px;
-  font-size: 26px;
-  font-weight: 600;
-}
-
-/* DASHBOARD CARDS */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 20px;
-}
-
-.card {
-  background: white;
-  padding: 25px;
-  border-radius: 12px;
-  box-shadow: 0 4px 10px rgba(0,0,0,0.07);
-  text-align: center;
-}
-
-.card h3 {
-  margin: 0;
-  font-weight: 500;
-  margin-bottom: 10px;
-}
-/* FORM STYLING */
-.form-container {
-  max-width: 500px;
-  margin: 0 auto;
-  padding: 30px;
-  background: white;
-  border-radius: 12px;
-  box-shadow: 0 4px 15px rgba(0,0,0,0.08);
-}
-
-.form-container h2 {
-  font-size: 24px;
-  font-weight: 600;
-  margin-bottom: 25px;
-  text-align: center;
-  color: #1e1f29;
-}
-
-.form-group {
+  gap: 12px;
   margin-bottom: 20px;
 }
 
-.form-group label {
-  display: block;
-  font-weight: 500;
-  margin-bottom: 8px;
-  color: #1e1f29;
-}
-
-.form-group input {
-  width: 100%;
-  padding: 10px 15px;
+input, select, button, textarea {
+  padding: 10px;
+  font-size: 14px;
   border: 1px solid #ccc;
-  border-radius: 8px;
-  font-size: 16px;
-  transition: 0.2s;
+  border-radius: 6px;
 }
 
-.form-group input:focus {
-  border-color: #4f46e5;
-  outline: none;
-}
-
-.form-submit-btn {
-  width: 100%;
-  background: #4f46e5;
+button {
+  background-color: #4a90e2;
   color: white;
-  padding: 12px;
   border: none;
-  border-radius: 8px;
-  font-size: 16px;
-  font-weight: 600;
   cursor: pointer;
-  transition: 0.2s;
+  transition: 0.3s;
 }
 
-.form-submit-btn:hover {
-  background: #3730a3;
+button:hover {
+  background-color: #357ab7;
+}
+
+/* ===== Lists ===== */
+ul {
+  list-style-type: none;
+  padding: 0;
+}
+
+li {
+  background-color: white;
+  padding: 12px 15px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+/* ===== Dashboard Cards ===== */
+.dashboard-card {
+  background-color: white;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  margin-bottom: 20px;
+}
+
+/* ===== Responsive ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .page-container {
+    padding: 15px;
+  }
+}
+/* study Sessions List */
+
+.study-sessions-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px; /* spacing between sessions */
+  padding: 0;
+}
+
+.study-session-item {
+  display: flex;
+  justify-content: space-between; /* Subject left, Duration right */
+  align-items: center;
+  background-color: white;
+  padding: 12px 15px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
 }
